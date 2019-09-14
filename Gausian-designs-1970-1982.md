@@ -66,7 +66,7 @@ gaussian 3 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-141625/118AF5D2A6
 	f/1.2 50mm might be Canon
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-148421/73DCCF20954BD1E876D3B25C1C729B6648914751FB09ED7A1A8835F90B1FA017/11/en
-        Max aperture not clear
+        f1.4 Non Nikon
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-098020/85CCFADC08E792EE21E49A9EF2552EF506728B69C564622857A0DEE4372AC0BF/11/en
         f1.2 43 angle of view but schema doesn't look like noct
