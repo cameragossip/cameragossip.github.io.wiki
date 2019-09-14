@@ -9,7 +9,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-014945/BF6793CBC30B9E9FCCD5752
       f2 50mm
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-024417/DE71AB04F3063054BBF366F0358C6FD81C6C41C2CD9B149109F48AD65AA49135/22/en
-       f1.4
+       f1.4, Ernest
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019388/CA548F608BE495223A1439CC4548142137D9074ECE0F22509D9AD85838755CC2/12/en
         f1.2 42 angle but schema doesn't look like noct
