@@ -16,6 +16,18 @@ https://patents.google.com/patent/US3572901A/ 18mmm f/4??
 
 https://patents.google.com/patent/US3507559A 35mm f2.8 PC Nikkor?
 
+
+28mm
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-095219/06DC6FD213AF1BA4B70118AC6A7B7DE7F7E7251592803289A72892F352AAE9A6/11/en
+
+28-45 zoom?
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S55-149914/009A7893AAE778B28CC5607B56A321D477FD4519051B0C454869709F322973CA/11/en
+
+
+Wakamiya 105mm UV Nikkor
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S61-090115/0E5F3D2CFEA4DFDC8D61F93856086FA897015131C9236B9848C5040DA1C20B02/11/en
+
+
 https://patents.google.com/patent/US5828490A Susumu Sato - VR telephoto nikkors?
 
 25mm f/4 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S35-007536/640189248E6DF04415271F546CB4E8C5D0B654462027AF102B0FDF90AD92556E/12/en
