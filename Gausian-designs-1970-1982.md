@@ -7,6 +7,9 @@ Also G01B13/00
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-024417/DE71AB04F3063054BBF366F0358C6FD81C6C41C2CD9B149109F48AD65AA49135/22/en
        f1.4
 
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019388/CA548F608BE495223A1439CC4548142137D9074ECE0F22509D9AD85838755CC2/12/en
+        f1.2 42 angle but schema doesn't look like noct
+
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019025/A088100508DD8FF1A13739447C82F8F9B4890F165D1DC28E23654E72A4920DAA/22/en
         Looks like f1.2 58mm 41 angle of view 
         
