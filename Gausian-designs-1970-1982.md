@@ -58,7 +58,8 @@ gaussian 2 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124632/4D2E4D552B
 	f/1.2 looks like 50mm f1/2 design
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-138823/F05DB9ED53738C98E4E2F6CCEF22ED530AE911B4765C84C9FC80ABFB04561956/11/en
-        Contains a 58mm f1.2 design - looks promising
+        Contains a 58mm f1.2 design
+        konica minolta
 
 1976
 
