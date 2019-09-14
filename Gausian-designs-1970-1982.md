@@ -25,6 +25,9 @@ gaussian 1 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124631/F1B5123849
 gaussian 2 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124632/4D2E4D552B6AAFBED439C9761D7E7E408C16653D3BE7F01FC9C4A377358D80FE/11/en
 	f/1.2 looks like 50mm f1/2 design
 
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-138823/F05DB9ED53738C98E4E2F6CCEF22ED530AE911B4765C84C9FC80ABFB04561956/11/en
+        Contains a 58mm f1.2 design - looks promising
+
 1976
 
 gaussian 3 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-141625/118AF5D2A6C72C2EBECB8B18CF208AB3367B93723022343C0278FCE697BE25A6/11/en
