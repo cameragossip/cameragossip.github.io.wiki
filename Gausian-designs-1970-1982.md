@@ -110,7 +110,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE518
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D36BCBE5197B2E9BC07C840C5BD9DB60EAB824A4F17/12/en
 	Seems like 50mm f1.2
-        Nikon
+        Nikon, refused
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-158225/BA3A4D109160589E6E04FB89AEB2A46165ABC031640C2CDE83A73DE6DA2D96A2/11/en
 	Might be f1.4 - not Nikon I think
