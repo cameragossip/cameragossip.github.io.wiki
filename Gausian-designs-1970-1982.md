@@ -107,7 +107,9 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-063824/BFC9C12338059E2FC339B2F
 1981
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-107209/603DEE941C2FB9A2093706B38EA073C05692CDCBFE465159D347752CE725AE72/11/en
-	Might be Canon f1.4
+	Nikon
+        Yoshinori Hamanishi 
+        50mm f1.8, 50mm f1.4 
 
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D9D3D6076A2FFDEF6AA598D83197522E151DDD83F7/11/en
