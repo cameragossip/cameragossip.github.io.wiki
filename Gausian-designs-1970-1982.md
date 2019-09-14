@@ -30,6 +30,8 @@ gaussian 2 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124632/4D2E4D552B
 gaussian 3 - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-141625/118AF5D2A6C72C2EBECB8B18CF208AB3367B93723022343C0278FCE697BE25A6/11/en
 	f/1.2 50mm might be Canon
 
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-148421/73DCCF20954BD1E876D3B25C1C729B6648914751FB09ED7A1A8835F90B1FA017/11/en
+        Max aperture not clear
 
 1977
 
