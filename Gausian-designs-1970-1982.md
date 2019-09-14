@@ -113,7 +113,7 @@ gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-107209/603DEE941C2F
 
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D9D3D6076A2FFDEF6AA598D83197522E151DDD83F7/11/en
-	Might be Canon f1.2
+	Canon f1.2
 
 
 1982
