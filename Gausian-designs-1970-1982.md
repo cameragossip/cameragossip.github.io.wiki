@@ -44,6 +44,9 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-122423/4496D7FB674ED0D8D0B0D8C
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-117420/20565010AA674682FB0CF2466D3AEFF9C846E156D57511277E321D424ACF0E08/11/en
       Looks like might be 50mm f1.2 / as well as 1.4
 
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE51854F364D98BFA9F229773FA9A86942D83CCB17ABE5/11/en
+      Another promising f1.2 design - focal length not clear
+
 1979
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D36BCBE5197B2E9BC07C840C5BD9DB60EAB824A4F17/12/en
