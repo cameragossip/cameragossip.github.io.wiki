@@ -148,7 +148,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D
 ### 1982
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S57-161822/6A47B9FE201368284CAF9BF5FF3ED4DED5CBCA80301D9724B40F22990B194AD1/11/en
-Looks like Wakamya 50mm f1.4
+        Nikon Koichi Wakamiya 50mm f1.4
 
 ### 1983
 
