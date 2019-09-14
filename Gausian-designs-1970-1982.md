@@ -20,7 +20,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019025/A088100508DD8FF1A137394
         
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019386/11A5E5B7F3402FB8E5CE6880733D70A7D4BAF4A4D81E659665709235F16E1A2D/12/en
-	f1.2 - might be the 55mm?
+	f1.2 Canon refused
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-034336/D4E956240D919CD911416BA057E33B1CD45EEFE5806B39DF1833DC39D08FA2FD/12/en
         unlikely f1.4 has extra element
