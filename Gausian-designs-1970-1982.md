@@ -16,6 +16,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019388/CA548F608BE495223A1439C
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019025/A088100508DD8FF1A13739447C82F8F9B4890F165D1DC28E23654E72A4920DAA/22/en
         Looks like f1.2 58mm 41 angle of view 
+        konica minolta
         
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-019386/11A5E5B7F3402FB8E5CE6880733D70A7D4BAF4A4D81E659665709235F16E1A2D/12/en
