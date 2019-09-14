@@ -91,7 +91,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-117420/20565010AA674682FB0CF24
       50mm f1.2 / as well as 1.4, 1.8, Minolta, refused
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE51854F364D98BFA9F229773FA9A86942D83CCB17ABE5/11/en
-      Another promising f1.2 design - focal length not clear
+     f1.2 design - 50mm
+     Not Nikon
 
 1979
 
