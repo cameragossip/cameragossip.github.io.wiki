@@ -41,6 +41,9 @@ gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-088020/80858B0E6B59
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-122423/4496D7FB674ED0D8D0B0D8C002559C81B2087BFB27AE77701F466338857D9784/11/en
       Looks promising but f1.4 and 50mm
 
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-117420/20565010AA674682FB0CF2466D3AEFF9C846E156D57511277E321D424ACF0E08/11/en
+      Looks like might be 50mm f1.2 / as well as 1.4
+
 1979
 
 gaussian - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D36BCBE5197B2E9BC07C840C5BD9DB60EAB824A4F17/12/en
