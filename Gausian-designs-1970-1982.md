@@ -173,7 +173,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-072415/89EB473232B052C6C5821C1
       50mm f1.4
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-121015/B2CE76D64F2D20D701B05692DF49B3573B40352B9BCF3FFA475FBD411CA006AE/11/en
-      Nikon refused
+      Nikon - appears to cover 50mm f1.8, f1.4, 105mm f1.8 and 135mm f2?
 
 ### 1985
 
