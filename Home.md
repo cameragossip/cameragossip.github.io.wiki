@@ -44,3 +44,7 @@ telephoto VR https://www.j-platpat.inpit.go.jp/c1800/PU/JP-H09-325269/CE0DEA2E7E
 
 35mm f2.5 rangefinder?
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S30-009238/12D3B1380AD7985CF80718B075DDA3DD1833F6D9FAB1F53C475B464256197356/12/en
+
+Could this be the 105mm f2.5
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S29-000535/3E099382524D7C791A5268296D9B7527C6A66C946A10392AC61ABBBFD5DF615E/12/en
+Can see Nippon Kogaku name
