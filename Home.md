@@ -12,6 +12,8 @@ G02B15/?
 
 assignee:(Nippon Kogaku) before:publication:19701231
 
+Japan patent: Nikon 000000411
+
 https://patents.google.com/patent/US3572901A/ 18mmm f/4??
 
 https://patents.google.com/patent/US3507559A 35mm f2.8 PC Nikkor?
