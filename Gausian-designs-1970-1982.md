@@ -115,10 +115,10 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE518
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D36BCBE5197B2E9BC07C840C5BD9DB60EAB824A4F17/12/en
 	Seems like 50mm f1.2
-        Nikon, refused
+        Nikon
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-158225/BA3A4D109160589E6E04FB89AEB2A46165ABC031640C2CDE83A73DE6DA2D96A2/11/en
-	Might be f1.4 - ricoh
+	Might be f1.4 - Ricoh
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-063824/BFC9C12338059E2FC339B2F78F1BDAF0CFC4343EA53FBA8A99EB1CF2F054DDFC/11/en
         unclear
@@ -126,7 +126,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-063824/BFC9C12338059E2FC339B2F
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-104334/17B8D7837CE78C2115A880E4E97FD9C9B643978F4AF0C3A4BA01D683BD37302C/11/en
      Nikon
      50mm f1.8
-     Soichi nakamura
+     Soichi Nakamura
  
 ### 1980
 
@@ -140,6 +140,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-107209/603DEE941C2FB9A2093706B
 	Nikon
         Yoshinori Hamanishi 
         50mm f1.8, 50mm f1.4 
+        Related to floating element design
 
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D9D3D6076A2FFDEF6AA598D83197522E151DDD83F7/11/en
