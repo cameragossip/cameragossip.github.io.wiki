@@ -162,7 +162,8 @@ f1.4
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S58-186714/AE806492CBC7CD12A6CCCD6FEEEA00D1899E6827B9620B88368D5FB225DC1D40/11/en
     angle 21.6 =  43.2 f1.4 and f1.2
     Nikon
-    Hamanishi - refused
+    Hamanishi 
+    Appears to be about floating element?
 
 ### 1984
 
