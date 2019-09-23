@@ -2,6 +2,10 @@
 
 Classifications: G02B9/00, G01B13/00, G02B11/00
 
+### 1963
+
+https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S38-012982/F0091108AD4724C1AF8C6D9E322F08138FA85A41AF153EC6A7AFA8BBDE82E19F/12/en
+     Nikon, lens unclear
 
 ### 1972
 
