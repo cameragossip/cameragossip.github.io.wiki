@@ -58,3 +58,5 @@ Fujie
 
 70-180mm micro
 https://patents.google.com/patent/US5717527A/en
+
+Wakamiya compact wide - https://patents.google.com/patent/US4457596A
