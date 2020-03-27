@@ -55,3 +55,6 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-037935/DB5EDF0E1C04AD9C752E32F
 Might be 20mm wide
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S61-090116/6EBF9E7FD074D858E902BA86EDD2B65C3B96E63550EC72ED9276B09DB045D85D/11/en
 Fujie
+
+70-180mm micro
+https://patents.google.com/patent/US5717527A/en
