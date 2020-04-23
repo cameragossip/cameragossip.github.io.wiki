@@ -1,0 +1,3 @@
+50mm f1.2 https://patents.google.com/patent/US3459468A/en
+50mm f1.4 https://patents.google.com/patent/US3552829A/en
+50mm f/2 https://patents.google.com/patent/US3076383A/en
