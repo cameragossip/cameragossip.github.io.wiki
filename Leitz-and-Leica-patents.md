@@ -3,3 +3,4 @@
 * 50mm f/2 https://patents.google.com/patent/US3076383A/en
 * 35mm f1.4 https://patents.google.com/patent/US5161060A/en
 * wide https://patents.google.com/patent/US3740120A/en
+* 800mm f6.3 https://patents.google.com/patent/US3536379A/en
