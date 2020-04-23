@@ -62,3 +62,5 @@ https://patents.google.com/patent/US5717527A/en
 Wakamiya compact wide - https://patents.google.com/patent/US4457596A
 
 E 75-150mm f/3.5 (JP 1981-1191108)
+
+* https://patents.google.com/patent/US3774991A/en - 1971 ED glass Shimizu 300, 600, 800, 1200
