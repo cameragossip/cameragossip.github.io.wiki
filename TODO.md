@@ -1,0 +1,1 @@
+* https://www.j-platpat.inpit.go.jp/c1800/PU/JP-2021-036283/6154CE9757DB95A47E8BCF60FF850832D03FC812418CFD9D1AD0037D737D74C3/11/en - blue spectrum glass? Also shows several lenses
