@@ -8,3 +8,5 @@
 * https://www.j-platpat.inpit.go.jp/c1800/PU/JP-2021-033242/2122B87633C0F73B8FD91AA674B352613186B02F15BE3CB56609DD1A7435BECA/11/en - 16-35mm f2.8 ?, 18-50mm f2.8-4, 16-50mm f4, 
 
 * https://worldwide.espacenet.com/patent/search/family/071840972/publication/WO2020157801A1?q=pn%3DWO2020157801A1 35-50mm f1.2 zoom
+
+* ASAHI - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S41-033251/8C66F3578A4EE8326BA15C6A5B1381704D4D99F7B16033FC2810796AC5DC841A/10/en - telephoto lens with fluorite
