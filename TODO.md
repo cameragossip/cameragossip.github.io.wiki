@@ -10,3 +10,5 @@
 * https://worldwide.espacenet.com/patent/search/family/071840972/publication/WO2020157801A1?q=pn%3DWO2020157801A1 35-50mm f1.2 zoom
 
 * ASAHI - https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S41-033251/8C66F3578A4EE8326BA15C6A5B1381704D4D99F7B16033FC2810796AC5DC841A/10/en - telephoto lens with fluorite
+
+* Shimizu - 300mm f4.5 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-043917/53F617136C6E41D3813A573E93D89F52D8913B071E50097D2097A6EC78CC658A/11/en
