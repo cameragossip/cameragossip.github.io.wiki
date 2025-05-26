@@ -12,6 +12,10 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S30-009471/98178C52AA695F16CFE51E9
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S38-012982/F0091108AD4724C1AF8C6D9E322F08138FA85A41AF153EC6A7AFA8BBDE82E19F/12/en
      Nikon, lens unclear
 
+### 1965
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-000386/12/en - is this Wakimoto?
+
 ### 1972
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-014945/BF6793CBC30B9E9FCCD57524FFC05F91BE24F37E21FDC557F3833B657DD56D5C/12/en
