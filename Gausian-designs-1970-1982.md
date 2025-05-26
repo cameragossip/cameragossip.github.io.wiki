@@ -7,10 +7,18 @@ Classifications: G02B9/00, G01B13/00, G02B11/00
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S30-009471/98178C52AA695F16CFE51E9DE4CC5B965F39F5C4233C236C9D79D1AB7F922434/12/en
     Looks similar to 105mm f2.5 but not Nikon?
 
+### 1962
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-008149/22/en - Nikkor 50mm f1.1 ?
+
 ### 1963
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S38-012982/F0091108AD4724C1AF8C6D9E322F08138FA85A41AF153EC6A7AFA8BBDE82E19F/12/en
      Nikon, lens unclear
+
+### 1964
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.95
 
 ### 1965
 
