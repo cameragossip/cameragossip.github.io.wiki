@@ -176,6 +176,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S57-161822/6A47B9FE201368284CAF9BF5FF3ED4DED5CBCA80301D9724B40F22990B194AD1/11/en
         Nikon Koichi Wakamiya 50mm f1.4
 
+https://patents.google.com/patent/US4514052A/en - Minolta patent for 50mm f1.2 with aspherical surface - Japanese patent JPS5898718A
+
 ### 1983
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S58-098718/F2DF90A31DE0B0C07F5459784CC77B63235D95AC844B518540E8DB8872EC9540/11/en
