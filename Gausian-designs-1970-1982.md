@@ -79,7 +79,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-005620/0A2451B7B1712E0D9EBCBF3
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-027699/2BF46DDBF01B198635E95570B0355BDCF960D215A0E38597AB3FE8F8076DF7C4/12/en
         Unclear but schema looks like f1.2 50mm
-        not nikon
+        Olympus I think - see also https://patents.google.com/patent/JPS51148421A/en
+
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-023891/00A0AA245CD99B3D12A05BD8EDDB8BA807331EEEA20C980084A29DCA24B6C25E/12/en
         f1.4 konica minolta
