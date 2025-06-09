@@ -53,7 +53,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045013/429E16DF2F84722169375E5
          f1.4 unlikely from schema
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-050731/17E071A89E73F0E61EAD4F38B2B7419895C18A473A31F7BBAD63A2C0D54828C8/12/en
-         Canon
+         Canon 50mm f2
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045011/5B403D7F15F533C4FC977D88A9AEE90407634D188953CA54CED15067F2FAC1CA/12/en
          Ricoh
