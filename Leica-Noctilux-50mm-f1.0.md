@@ -16,3 +16,4 @@ http://www.marcocavina.com/articoli_fotografici/50mm_Leica_a_telemetro/00_pag.ht
 
 https://zhuanlan.zhihu.com/p/675385066
 
+Sidney Ray in Applied Photographic Optics says that the Noctilux contains 'glasses with indices 1.6808, 1.7343, 1.7918 and 1.7922 and an exceptional 1.9005.'
