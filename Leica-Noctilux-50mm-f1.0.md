@@ -14,3 +14,5 @@ http://www.marcocavina.com/articoli_fotografici/50mm_Leica_a_telemetro/00_pag.ht
 * Laf21 1.7919 47.24
 * Laf21
 
+https://zhuanlan.zhihu.com/p/675385066
+
