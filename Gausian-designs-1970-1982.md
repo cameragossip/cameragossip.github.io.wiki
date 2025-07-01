@@ -125,6 +125,9 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-088020/80858B0E6B59DF6E01249ED
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-086329/74AFC88FFB43A9C259999B3E9DF19A38BA68412D05BE4ED9DC627993D40F62A7/11/en
         Minolta refused
 
+https://patents.google.com/patent/JPS5286329A/en - Minolta
+
+
 ### 1978
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-122423/4496D7FB674ED0D8D0B0D8C002559C81B2087BFB27AE77701F466338857D9784/11/en
@@ -132,10 +135,12 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-122423/4496D7FB674ED0D8D0B0D8C
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-117420/20565010AA674682FB0CF2466D3AEFF9C846E156D57511277E321D424ACF0E08/11/en
       50mm f1.2 / as well as 1.4, 1.8, Minolta, refused
+https://worldwide.espacenet.com/patent/search?q=pn%3DJPS53117420A - Minolta
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE51854F364D98BFA9F229773FA9A86942D83CCB17ABE5/11/en
      f1.2 design - 50mm
      Not Nikon
+
 
 ### 1979
 
@@ -171,6 +176,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-107209/603DEE941C2FB9A2093706B
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D9D3D6076A2FFDEF6AA598D83197522E151DDD83F7/11/en
 	Canon f1.2L
+
+https://worldwide.espacenet.com/patent/search/family/011656626/publication/JPS56104311A - Minolta 50mm f1.8?
 
 ### 1982
 
