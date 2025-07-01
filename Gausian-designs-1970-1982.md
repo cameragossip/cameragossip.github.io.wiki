@@ -33,6 +33,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-000386/12/en - is this Wakimot
 https://worldwide.espacenet.com/patent/search?q=pn%3DDE1547118A1
 Asahi 
 
+https://patents.google.com/patent/US3451745A/en
+
 ### 1967
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en
