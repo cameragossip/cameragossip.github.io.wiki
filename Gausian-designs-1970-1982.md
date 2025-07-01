@@ -28,6 +28,10 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.9
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-000386/12/en - is this Wakimoto?
 
+### 1967
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en
+
 ### 1972
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-014945/BF6793CBC30B9E9FCCD57524FFC05F91BE24F37E21FDC557F3833B657DD56D5C/12/en
