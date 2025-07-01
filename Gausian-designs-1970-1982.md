@@ -28,9 +28,15 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.9
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-000386/12/en - is this Wakimoto?
 
+### 1966
+
+https://worldwide.espacenet.com/patent/search?q=pn%3DDE1547118A1
+Asahi 
+
 ### 1967
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en
+Same as the german version?
 
 ### 1972
 
