@@ -65,6 +65,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045011/5B403D7F15F533C4FC977D8
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045010/72E18DC306C46BFB99C710956DE764A14C12780CABF9C1A7060A27C20CB2ED7F/12/en
          Miranda
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-045013/12/en
+
 ### 1973
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S48-010083/AAA8166B26F7646994B05B2EF7717F30383DDA9D912D72566296704C58857443/12/en
@@ -88,6 +90,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-027699/2BF46DDBF01B198635E9557
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-023891/00A0AA245CD99B3D12A05BD8EDDB8BA807331EEEA20C980084A29DCA24B6C25E/12/en
         f1.4 konica minolta
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-005620/11/en
 
 ### 1975
 
