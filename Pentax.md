@@ -1,0 +1,1 @@
+assignee:(ASAHI OPTICAL CO LTD) 
