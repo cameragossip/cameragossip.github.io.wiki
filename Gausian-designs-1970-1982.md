@@ -178,6 +178,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S56-075613/49B016ED576D2562FABA38D
 	Canon f1.2L
 
 https://worldwide.espacenet.com/patent/search/family/011656626/publication/JPS56104311A - Minolta 50mm f1.8?
+https://patents.google.com/patent/US4444473A/en
 
 ### 1982
 
