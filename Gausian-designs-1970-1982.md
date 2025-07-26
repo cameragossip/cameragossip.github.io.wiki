@@ -6,6 +6,11 @@ Classifications: G02B9/00, G01B13/00, G02B11/00
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S28-006685/12/en - canon 50mm f1.8 Serenar
 
+### 1954
+
+Konica Hexanon 60mm f1.2
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S29-002028/12/en
+
 ### 1955
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S30-009471/98178C52AA695F16CFE51E9DE4CC5B965F39F5C4233C236C9D79D1AB7F922434/12/en
