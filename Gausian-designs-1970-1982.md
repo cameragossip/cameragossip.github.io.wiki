@@ -11,6 +11,9 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S28-006685/12/en - canon 50mm f1.8
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S30-009471/98178C52AA695F16CFE51E9DE4CC5B965F39F5C4233C236C9D79D1AB7F922434/12/en
     Looks similar to 105mm f2.5 but not Nikon?
 
+Zunow 1.1 (1955)
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S30-009464/12/en
+
 ### 1960
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S35-003550/22/en Canon 50mm f1.2 - prelude to 0.95?
