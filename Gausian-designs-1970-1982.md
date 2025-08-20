@@ -52,6 +52,10 @@ https://patents.google.com/patent/US3451745A/en
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en
 Same as the german version?
 
+### 1969
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-015515/12/en Canon f2
+
 ### 1972
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-014945/BF6793CBC30B9E9FCCD57524FFC05F91BE24F37E21FDC557F3833B657DD56D5C/12/en
