@@ -124,6 +124,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-023891/00A0AA245CD99B3D12A05BD
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-005620/11/en
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-053419/11/en - Konica Minolta f1.7
+
 ### 1975
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124631/F1B5123849C7F9ACDA9CAD52BB920D254A2B0CB1716186EFBEBB9E80BC7021BA/11/en
