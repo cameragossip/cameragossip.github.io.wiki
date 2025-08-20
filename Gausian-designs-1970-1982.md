@@ -252,6 +252,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S58-186714/AE806492CBC7CD12A6CCCD6
     Hamanishi 
     Appears to be about floating element?
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S58-136010/11/en Canon f1.8
+
 ### 1984
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-149312/855A91A76D796B2772B3D48650A3375BF6E71490040BA7C0AD6C362B5BB2EC02/11/en
