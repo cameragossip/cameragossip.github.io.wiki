@@ -63,6 +63,10 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-011292/12/en Asahi f1.8 1964 a
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-015515/12/en Canon f2
 
+### 1970
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S45-030304/12/en Zeiss f1.4
+
 ### 1971
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S46-041339/12/en Canon f1.8
