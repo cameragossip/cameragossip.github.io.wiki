@@ -49,8 +49,7 @@ https://patents.google.com/patent/US3451745A/en
 
 ### 1967
 
-https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en
-Same as the german version?
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en Asahi f1.2
 
 ### 1969
 
