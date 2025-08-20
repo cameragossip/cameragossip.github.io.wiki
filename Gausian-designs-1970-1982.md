@@ -85,7 +85,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-034336/D4E956240D919CD911416BA
         Canon f1.4
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045013/429E16DF2F84722169375E5FEA928CE3C29063761D4389263728EDED40E62611/12/en
-         f1.4 unlikely from schema
+        Olympus f1.4
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-050731/17E071A89E73F0E61EAD4F38B2B7419895C18A473A31F7BBAD63A2C0D54828C8/12/en
          Canon 50mm f2
