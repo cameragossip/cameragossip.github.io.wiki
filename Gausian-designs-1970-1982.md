@@ -51,6 +51,8 @@ https://patents.google.com/patent/US3451745A/en
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-025212/12/en Asahi f1.2
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-018597/22/en Nikon f1.4 (Wakimoto - 1964 app)
+
 ### 1969
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-015515/12/en Canon f2
