@@ -42,6 +42,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-000386/12/en - is this Wakimot
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-028384/12/en Asahi Optical Industry Co Ltd 50mm f1.4 sonnar Saburo matsumoto
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-024553/12/en - canon 50mm f1.2
+
 ### 1966
 
 https://worldwide.espacenet.com/patent/search?q=pn%3DDE1547118A1
