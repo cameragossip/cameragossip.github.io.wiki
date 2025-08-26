@@ -157,7 +157,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-148421/73DCCF20954BD1E876D3B25
 Jihei Nakagawa, Olympus Optical Co., Ltd.
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-098020/85CCFADC08E792EE21E49A9EF2552EF506728B69C564622857A0DEE4372AC0BF/11/en
-        f1.2 43 angle of view but schema doesn't look like noct
+        f1.2 43 angle of view Olympus
 
 ### 1977
 
