@@ -34,6 +34,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S38-012982/F0091108AD4724C1AF8C6D9
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-019786/12/en - Canon 50mm f1.4
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-011587/12/en - Minolta f1.8
+
 ### 1964
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.95
