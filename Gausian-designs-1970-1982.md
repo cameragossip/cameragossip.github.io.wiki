@@ -63,6 +63,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-018597/22/en Nikon f1.4 (Wakim
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-011292/12/en Asahi f1.8 1964 app
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S42-005581/12/en - Olympus f1.2 - 40 degree
+
 ### 1969
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S44-015515/12/en Canon f2
