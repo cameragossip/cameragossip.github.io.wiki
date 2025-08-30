@@ -32,6 +32,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-008149/22/en - Nikkor 50mm f1.
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S38-012982/F0091108AD4724C1AF8C6D9E322F08138FA85A41AF153EC6A7AFA8BBDE82E19F/12/en
      Nikon, lens unclear
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-019786/12/en - Canon 50mm f1.4
+
 ### 1964
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.95
