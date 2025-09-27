@@ -205,8 +205,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D3
 	Seems like 50mm f1.2
         Nikon
 
-https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-158225/BA3A4D109160589E6E04FB89AEB2A46165ABC031640C2CDE83A73DE6DA2D96A2/11/en
-	Might be f1.4 - Ricoh
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S54-158225/11/en - Ricoh 50mm f1.4
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-063824/BFC9C12338059E2FC339B2F78F1BDAF0CFC4343EA53FBA8A99EB1CF2F054DDFC/11/en
         unclear
