@@ -77,6 +77,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S45-030304/12/en Zeiss f1.4
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S46-041339/12/en Canon f1.8
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S46-041340/12/en Canon f1.8
+
 ### 1972
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-014945/BF6793CBC30B9E9FCCD57524FFC05F91BE24F37E21FDC557F3833B657DD56D5C/12/en
