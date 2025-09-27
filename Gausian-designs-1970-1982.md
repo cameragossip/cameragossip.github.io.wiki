@@ -50,6 +50,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S40-024553/12/en - canon 50mm f1.2
 
 ### 1966
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S41-014271/22/en Asahi? 
+
 https://worldwide.espacenet.com/patent/search?q=pn%3DDE1547118A1
 Asahi 
 
