@@ -186,10 +186,10 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S52-088020/11/en
 	50mm f1.8 nikkor Sei Matsui
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-105816/491954F9DEA106EA7A662346C9D1247A7593E28E8DA76D5B403DA010CF481A74/11/en
-        f1.2 50mm design
+        f1.2 50mm design Olympus
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-007723/8CE0434B289FD4432B539670DC5AF4A61A55F387D525078FAB7D715FACCBA687/11/en
-        Another f1.2 50mm design
+        Another f1.2 50mm design Konica
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-088020/80858B0E6B59DF6E01249EDD5025E9B85D8D407378558AF088176341B06AA0E8/11/en
         Nikon 50mm f1.8
@@ -223,7 +223,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-043386/008C62531104C2FE139F6D3
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S54-158225/11/en - Ricoh 50mm f1.4
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-063824/BFC9C12338059E2FC339B2F78F1BDAF0CFC4343EA53FBA8A99EB1CF2F054DDFC/11/en
-        unclear
+        NIDEC COPAL CORPORATION 
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S54-104334/17B8D7837CE78C2115A880E4E97FD9C9B643978F4AF0C3A4BA01D683BD37302C/11/en
      Nikon
@@ -277,10 +277,10 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S58-136010/11/en Canon f1.8
 ### 1984
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-149312/855A91A76D796B2772B3D48650A3375BF6E71490040BA7C0AD6C362B5BB2EC02/11/en
-     52mm f1.2
+     52mm f1.2 ] ASAHI OPTICAL CO LTD with variable index
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-072415/89EB473232B052C6C5821C187941E1A19733166CE0FC1B2834B698DB4F7E1909/11/en
-      50mm f1.4
+      50mm f1.4 Ricoh
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-121015/B2CE76D64F2D20D701B05692DF49B3573B40352B9BCF3FFA475FBD411CA006AE/11/en
       Nikon - appears to cover 50mm f1.8, f1.4, 105mm f1.8 and 135mm f2?
@@ -288,5 +288,5 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S59-121015/B2CE76D64F2D20D701B0569
 ### 1985
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S60-159817/D27467CE1D2FE23FF9B3004D2E477A8CC7D5BB494239AFF805E7B2A7977D5779/11/en
-     50mm f1.2
+     50mm f1.2 Canon - not made
 
