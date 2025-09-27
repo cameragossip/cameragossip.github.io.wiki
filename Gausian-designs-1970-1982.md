@@ -154,6 +154,9 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-138823/F05DB9ED53738C98E4E2F6C
         Contains a 58mm f1.2 design
         konica minolta
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-003164/12/en
+        Canon 50mm f1.8
+
 ### 1976
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S51-141625/11/en
