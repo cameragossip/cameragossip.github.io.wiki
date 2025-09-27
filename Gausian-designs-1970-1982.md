@@ -167,8 +167,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S51-098020/85CCFADC08E792EE21E49A9
 
 ### 1977
 
-https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-088020/80858B0E6B59DF6E01249EDD5025E9B85D8D407378558AF088176341B06AA0E8/11/en
-	Might be f1.8 nikkor
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S52-088020/11/en
+	50mm f1.8 nikkor Sei Matsui
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S52-105816/491954F9DEA106EA7A662346C9D1247A7593E28E8DA76D5B403DA010CF481A74/11/en
         f1.2 50mm design
