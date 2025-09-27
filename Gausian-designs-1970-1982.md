@@ -211,7 +211,7 @@ https://worldwide.espacenet.com/patent/search?q=pn%3DJPS53117420A - Minolta
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S53-069031/E050E005A7D24C63A8AE51854F364D98BFA9F229773FA9A86942D83CCB17ABE5/11/en
      f1.2 design - 50mm
-     Not Nikon
+     Olympus
 
 
 ### 1979
