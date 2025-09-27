@@ -144,8 +144,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-053419/11/en - Konica Minolta 
 
 ### 1975
 
-https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S50-124631/F1B5123849C7F9ACDA9CAD52BB920D254A2B0CB1716186EFBEBB9E80BC7021BA/11/en
-	looks like f/1.4
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-124631/11/en
+	olympus? 50mm f/1.4
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-124632/11/en
 	olympus? 50mm f1.2 design
