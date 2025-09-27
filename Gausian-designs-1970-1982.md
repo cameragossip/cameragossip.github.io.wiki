@@ -142,6 +142,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-005620/11/en
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-053419/11/en - Konica Minolta f1.7
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-053428/11/en - Olympus
+
 ### 1975
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S50-124631/11/en
