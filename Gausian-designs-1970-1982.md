@@ -127,8 +127,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-053420/DF9D487280BFFF32257EF94
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-051937/11/en
 	50mm f1.4 Ricoh
 
-https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-005620/0A2451B7B1712E0D9EBCBF34ED6BF4F7DFA2E63DC252F1C561EE41D511C50E1F/11/en
-	f1.4 50mm
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S49-005620/11/en
+	f1.4 50mm Olympus?
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-027699/2BF46DDBF01B198635E95570B0355BDCF960D215A0E38597AB3FE8F8076DF7C4/12/en
         f1.2 50mm
