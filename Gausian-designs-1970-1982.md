@@ -113,6 +113,7 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S47-045010/72E18DC306C46BFB99C7109
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-045013/12/en
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-042330/12/en
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S47-008110/12/en
          Canon 50mm f1.8
 
 ### 1973
