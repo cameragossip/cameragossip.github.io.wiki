@@ -119,6 +119,8 @@ https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S48-010083/AAA8166B26F7646994B05B2
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-003752/11/en - Asahi f1.7
 
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S48-092021/11/en - canon 50mm f1.8?
+
 ### 1974
 
 https://www.j-platpat.inpit.go.jp/c1800/PU/JP-S49-053420/DF9D487280BFFF32257EF943C310E05F3A6984F12058FC84515BBAD043EF1503/11/en
