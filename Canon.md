@@ -1,0 +1,1 @@
+* https://rangefinderforum.com/threads/some-lens-patents-found-1-5-35-and-1-8-85.34598/
