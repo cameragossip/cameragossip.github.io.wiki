@@ -1,5 +1,5 @@
 Was it this guy: Takeo Ichimura
-He had patents under Nippon Chemical and then jointly with Nippon Kogaku.
+Note: Nippon Kogaku incorrectly translated as Nippon Chemical.
 
 PC102
 
