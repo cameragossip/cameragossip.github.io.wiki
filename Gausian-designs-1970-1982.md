@@ -2,6 +2,8 @@
 
 Classifications: G02B9/00, G01B13/00, G02B11/00
 
+
+
 ### 1953
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S28-006685/12/en - canon 50mm f1.8 Serenar
@@ -39,6 +41,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S38-011587/12/en - Minolta f1.8
 ### 1964
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-010178/12/en - canon 50mm f0.95
+
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S39-027228/22/en Leica Summicron 35m f2?
 
 ### 1965
 
