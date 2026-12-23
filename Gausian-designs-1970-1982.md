@@ -26,6 +26,8 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S30-009464/12/en
 Zeiss Contarex Planar 50mm f2?
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S31-008630/12/en
 
+Also Zeiss?
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S31-000478/12/en
 
 ### 1960
 
