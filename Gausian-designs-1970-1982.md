@@ -21,6 +21,12 @@ https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S30-009471/12/en
 Zunow 1.1 (1955)
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S30-009464/12/en
 
+### 1956
+
+Zeiss Contarex Planar 50mm f2?
+https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S31-008630/12/en
+
+
 ### 1960
 
 https://www.j-platpat.inpit.go.jp/c1801/PU/JP-S35-003550/22/en Canon 50mm f1.2 - prelude to 0.95?
